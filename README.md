@@ -15,4 +15,4 @@
 
 [Перейти к началу работы](getting-started/)
 
-[Пример изображения в ссылке](https://www.khronos.org/vulkan/): ![Vulkan](images/icon.jpg)
+[![Vulkan](images/icon.jpg)](https://www.khronos.org/vulkan/)

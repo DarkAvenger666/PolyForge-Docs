@@ -4,7 +4,7 @@
 
 ## Этапы пайплайна
 
-![Пайплайн Vulkan](images/vulkan-pipeline.jpg)
+![Пайплайн Vulkan](../images/vulkan-pipeline.jpg)
 
 ### Основные компоненты
 
@@ -32,5 +32,3 @@ Future<void> initVulkan() async {
 > Цитата: "Vulkan provides a more explicit control over the GPU compared to OpenGL."
 
 [Официальный сайт Khronos Vulkan](https://www.khronos.org/vulkan/)
-
-![Изображение в ссылке](https://www.khronos.org/vulkan/)
