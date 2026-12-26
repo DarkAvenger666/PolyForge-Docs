@@ -16,5 +16,5 @@
 
 Подробнее в подразделах:
 
-- [Модели](models/)
-- [Текстуры](textures/)
+- [Модели](/features/models/README.md)
+- [Текстуры](/features/textures/README.md)
